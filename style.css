@@ -1,12 +1,74 @@
 body {
-  /* 1. Text color */
-  color: #2c3e50;
-  /* 2. Background color */
-  background-color: #f4f1ea;
-  /* 3. Font family */
-  font-family: "Georgia", "Times New Roman", serif;
-  /* 4. Font size */
-  font-size: 18px;
-  /* 5. Line height (spacing between lines) */
-  line-height: 1.6;
+    /* 1. Text color */
+    color: #2c3e50;
+    /* 2. Background color */
+    background-color: #f4f1ea;
+    /* 3. Font family */
+    font-family: "Georgia", "Times New Roman", serif;
+    /* 4. Font size */
+    font-size: 18px;
+    /* 5. Line height (spacing between lines) */
+    line-height: 1.6;
+}
+
+/* ქართული შრიფტის ჩატვირთვა Google Fonts-იდან */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;700&display=swap");
+
+body {
+    /* 1. Text color: მუქი ლურჯი */
+    color: #1e2a3a;
+    /* 2. Background color: რბილი გრადიენტი */
+    background: linear-gradient(135deg, #e0eafc 0%, #f5f7fa 100%);
+    min-height: 100vh;
+    /* 3. Font family: ქართულისთვის შესაფერისი შრიფტი */
+    font-family: "Noto Sans Georgian", "Sylfaen", "Segoe UI", sans-serif;
+    /* 4. Font size */
+    font-size: 18px;
+    /* 5. Line height */
+    line-height: 1.7;
+
+    margin: 0;
+    padding: 40px 20px;
+}
+
+/* სათაური */
+h1 {
+    color: #2b5876;
+    font-size: 2.4rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 24px;
+    letter-spacing: 0.5px;
+}
+
+/* სათაურის ქვეშ დეკორატიული ხაზი */
+h1::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 4px;
+    margin: 12px auto 0;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #4e9af1, #2b5876);
+}
+
+/* ტექსტი ბარათის სახით */
+p {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 24px 28px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(43, 88, 118, 0.12);
+}
+
+/* ბმულები */
+a {
+    color: #4e9af1;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
 }
